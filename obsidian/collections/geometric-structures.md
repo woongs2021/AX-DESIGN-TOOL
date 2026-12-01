@@ -20,6 +20,8 @@ captures:
   - midnight-diagonal-band
   - woven-color-lattice
   - mono-grid-blocks
+  - inked-color-blocks
+  - verdigris-dune-shadow
 ---
 
 # 기하 구조

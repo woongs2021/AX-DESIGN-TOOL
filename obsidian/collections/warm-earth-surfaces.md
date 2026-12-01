@@ -22,6 +22,10 @@ captures:
   - warm-horizontal-washes
   - pastel-horizon-wash
   - coral-soft-dunes
+  - offset-verdigris-forms
+  - inked-color-blocks
+  - mist-blue-horizon
+  - verdigris-dune-shadow
 ---
 
 # 웜 어스 면

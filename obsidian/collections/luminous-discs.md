@@ -10,6 +10,7 @@ captures:
   - cyan-luminous-arc-edge
   - frosted-blue-glass-disc
   - monolithic-ring
+  - monochrome-disc-texture
 ---
 
 # 발광 원반

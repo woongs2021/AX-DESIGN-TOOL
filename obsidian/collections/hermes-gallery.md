@@ -1,7 +1,7 @@
 ---
 slug: hermes-gallery
 title: "Hermes 비주얼 스터디"
-description: "Hermes-project-assets Midjourney 카탈로그 64건."
+description: "Hermes-project-assets Midjourney 카탈로그 70건."
 captures:
   - capsule-pattern
   - directional-flow
@@ -67,8 +67,14 @@ captures:
   - coral-soft-dunes
   - blue-paper-planes
   - screenprint-flower-bloom
+  - offset-verdigris-forms
+  - inked-color-blocks
+  - monochrome-disc-texture
+  - mist-blue-horizon
+  - verdigris-dune-shadow
+  - fuchsia-flower-bloom
 ---
 
 # Hermes 비주얼 스터디
 
-Hermes-project-assets의 Midjourney 카탈로그 64건. 색면, 원반, 아치, 격자, 발광 면.
+Hermes-project-assets의 Midjourney 카탈로그 70건. 색면, 원반, 아치, 격자, 발광 면.

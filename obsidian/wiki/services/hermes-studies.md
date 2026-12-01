@@ -1,6 +1,6 @@
 ---
 title: Hermes studies
-summary: Hermes-project-assets Midjourney 카탈로그 64건. 색면·원반·기하 스터디.
+summary: Hermes-project-assets Midjourney 카탈로그 70건. 색면·원반·기하 스터디.
 visibility: public
 ---
 
@@ -61,3 +61,9 @@ visibility: public
 - [[coral-soft-dunes]]
 - [[blue-paper-planes]]
 - [[screenprint-flower-bloom]]
+- [[offset-verdigris-forms]]
+- [[inked-color-blocks]]
+- [[monochrome-disc-texture]]
+- [[mist-blue-horizon]]
+- [[verdigris-dune-shadow]]
+- [[fuchsia-flower-bloom]]
