@@ -2,6 +2,10 @@
 
 Append-only timeline. Each entry starts with `## [YYYY-MM-DD] <operation> | <title>`.
 
+## [2026-12-01] ingest | Midjourney 카탈로그 70건
+
+그래픽 라이브러리를 Hermes-project-assets의 Midjourney 카탈로그(`midjourney/catalog.json`, 2026-12-01 생성, 70건)에 맞췄다. 기존 64건은 그대로 일치했고, 11월 29일에 만든 66–71 여섯 건(offset-verdigris-forms, inked-color-blocks, monochrome-disc-texture, mist-blue-horizon, verdigris-dune-shadow, fuchsia-flower-bloom)을 더했다. 66–71은 Release 원본이 없어 공개 프리뷰(1024px JPG)를 라이브러리 이미지로 둔다.
+
 ## [2026-11-22] update | 행사 후기 페이지
 
 Conference 탭 상단 바 오른쪽 끝에 **행사 후기** 버튼을 두고, `#/conference/review`에 11월 20일 AI + DESIGN FUTURES 세미나 후기를 블로그 형태로 정리했다. 사진은 `presentation/conference/pictures`의 11장이며, 03이 비어 있던 번호를 01–11로 다시 맞추고 파일 이름을 NFC로 저장했다. 글은 `행사 후기.txt`를 바탕으로 맞춤법과 표기(AI, UI/UX, Vizcom, Meshy AI 등)를 다듬어 사진 사이사이에 넣었고, 세션 시간·연사·강연 주제는 덱의 연사 카드에서 가져왔다. 페이지에 들어오면 제목이 프로그레시브 블러로 써지고 사진이 아래에서 올라오며 나타난다. 아래쪽 제목과 사진은 처음 화면에 보일 때 한 번만 재생된다. 사진 모서리는 24px다.
